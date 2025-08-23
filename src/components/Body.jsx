@@ -10,7 +10,7 @@ const Body = () => {
   
   useEffect(()=>{
     const fetchData = async () => {
-    await axios("https://www.swiggy.com/dapi/restaurants/list/v5?lat=12.9352403&lng=77.624532&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING").then(res => {
+    await axios.get("https://www.swiggy.com/dapi/restaurants/list/v5?lat=12.9352403&lng=77.624532&is-seo-homepage-enabled=true&page_type=DESKTOP_WEB_LISTING").then(res => {
       setListOfResturent(res.data?.data?.cards)
     }
     ).catch((err)=>{
@@ -19,7 +19,6 @@ const Body = () => {
   }
     fetchData();
   }, []);
-  console.log(ListOfResturent)
   return (
     <div className="body">
       {/* we have lots of component */}

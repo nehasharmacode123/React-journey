@@ -1,7 +1,7 @@
 import { LOGO_URL } from "../../utils/contants";
 
 const Header = () => {
-  console.log(LOGO_URL);
+  // console.log(LOGO_URL);
   
   return (
     <div className="header">
